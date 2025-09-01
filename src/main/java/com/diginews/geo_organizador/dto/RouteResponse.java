@@ -10,5 +10,6 @@ public record RouteResponse(
         Point origin,
         List<Leg> legs,
         @Schema(description = "Distância total em km", example = "1025.573")
-        double totalDistanceKm
+        double totalDistanceKm,
+        String msgErro
 ) {}
